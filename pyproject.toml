@@ -1,0 +1,17 @@
+[project]
+name = "docscan"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Isira",email = "isira.udattha@gmail.com"},
+]
+dependencies = [
+    "numpy==2.2.6",
+    "opencv-python==4.11.0.86",
+    "pdf2image==1.17.0",
+    "pillow==11.1.0",
+    "pypdf2==3.0.1",
+]
+requires-python = "==3.14.*"
+readme = "README.md"
+license = {text = "MIT"}
